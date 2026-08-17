@@ -1,3 +1,5 @@
+
+
 # Embedded-project
 Various embeded projects about stm32
 ## 以下均为c语言所编写的stm32单片机系列代码并用keil编译器进行开发
@@ -7,7 +9,7 @@ Various embeded projects about stm32
 2017浙江省机械设计竞赛省赛作品源代码
 1. 光电门底层感知
 2. 步进电机底层控制
-3. 串口底层（主要用于与串口触摸屏连接）
+3. 蓝牙串口底层（主要用于与串口触摸屏连接）
 4. 状态机编码思想
 5. 整个工作流程，配合机械和电子部分，实现多种洗发功能
 
